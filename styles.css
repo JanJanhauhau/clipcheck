@@ -1,0 +1,12 @@
+body { font-family: system-ui, sans-serif; max-width: 720px; margin: 0 auto; padding: 24px; line-height: 1.5; color: #111; }
+.sub { color: #444; }
+section { border: 1px solid #ddd; border-radius: 8px; padding: 16px; margin: 16px 0; }
+label { display: block; margin-top: 12px; font-weight: 600; }
+input, textarea, select, button { font: inherit; margin-top: 6px; }
+input, textarea, select { width: 100%; box-sizing: border-box; padding: 8px; }
+button { padding: 10px 16px; cursor: pointer; }
+.error { color: #b00020; min-height: 1.2em; }
+.preview-box { width: 135px; height: 240px; background: #222; color: #fff; display: flex; align-items: center; justify-content: center; text-align: center; margin: 12px 0; }
+.preview-box.youtube { width: 320px; height: 180px; }
+.summary { background: #eef6ee; border: 1px solid #9ccc9c; padding: 12px; border-radius: 6px; }
+video { width: 100%; margin-top: 12px; }

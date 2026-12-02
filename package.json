@@ -1,0 +1,1 @@
+{"description":"Mini clip maker with a Playwright test battery traced to customer tickets — built with AI assistance for the OpusClip CX Test Automation Intern application.","devDependencies":{"@playwright/test":"^1.49.0","serve":"^14.2.0"},"name":"clipcheck","scripts":{"start":"npx serve -l 4173","test":"playwright test"},"version":"1.0.0"}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ClipCheck — Mini clip maker + test battery</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <h1>ClipCheck</h1>
+    <p class="sub">Upload a video, pick a clip, add a caption, export for TikTok. Built with AI assistance — see README for what the model got wrong.</p>
+
+    <section aria-label="Upload">
+      <h2>1. Upload</h2>
+      <label for="upload-input">Choose a video file</label>
+      <input data-testid="upload-input" id="upload-input" type="file" accept="video/*">
+      <button data-testid="sample-button" id="sample-button" type="button">Use sample video instead</button>
+      <p data-testid="file-name" id="file-name">No video loaded yet.</p>
+      <p data-testid="upload-error" id="upload-error" class="error" role="alert"></p>
+      <video data-testid="video-preview" id="video-preview" controls preload="metadata" style="display:none"></video>
+    </section>
+
+    <section aria-label="Clip">
+      <h2>2. Clip</h2>
+      <label for="start-input">Clip start (seconds)</label>
+      <input data-testid="start-input" id="start-input" type="number" min="0" step="0.1" value="0">
+      <label for="end-input">Clip end (seconds)</label>
+      <input data-testid="end-input" id="end-input" type="number" min="0" step="0.1" value="10">
+      <p data-testid="clip-error" id="clip-error" class="error" role="alert"></p>
+      <p data-testid="clip-length" id="clip-length"></p>
+    </section>
+
+    <section aria-label="Caption">
+      <h2>3. Caption</h2>
+      <label for="caption-input">Caption (max 100 characters)</label>
+      <textarea data-testid="caption-input" id="caption-input" rows="3" maxlength="100" placeholder="Add a caption before exporting"></textarea>
+      <p><span data-testid="caption-count" id="caption-count">0</span> / 100</p>
+      <p data-testid="caption-error" id="caption-error" class="error" role="alert"></p>
+    </section>
+
+    <section aria-label="Export">
+      <h2>4. Export</h2>
+      <label for="format-select">Export format</label>
+      <select data-testid="format-select" id="format-select">
+        <option value="tiktok">TikTok — 9:16 (1080 × 1920)</option>
+        <option value="youtube">YouTube — 16:9 (1920 × 1080)</option>
+      </select>
+      <div data-testid="preview-box" id="preview-box" class="preview-box tiktok">
+        <span id="preview-label">Preview: 9:16</span>
+      </div>
+      <button data-testid="export-button" id="export-button" type="button">Export clip</button>
+      <p data-testid="export-error" id="export-error" class="error" role="alert"></p>
+      <div data-testid="export-summary" id="export-summary" class="summary" style="display:none"></div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
